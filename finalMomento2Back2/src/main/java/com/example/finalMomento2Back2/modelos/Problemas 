@@ -1,0 +1,20 @@
+Errores y soluciones
+
+1. La carpeta está bajo gadle, la pasé a Maven
+2. Falta de @Id en curso y docente
+3. en Docente se agrego ambos constructores y sus Getter and setter
+4. en usuario se agrego el constructor con sus getter and setter, este ya
+   tenia el constructor vacio y el @Column estaba mal escrito
+5. en Curso se corrigio el @Id, se agrego ; a  "private String nombre;"
+   y faltaba el tipo de dato y el ; en "private Docente docente;"
+   Se le corrigio el constructor para agregar Docente
+6. dos @Entity estaban mal escritos: @entit
+7. Para los @onetoone @onetomany y @manytoone usé IA para poder "solucionarlos"
+   ya que estos no los hemos visto en clase hasta ahora y el @Ge se corrigio a
+   @GeneratedValue
+
+
+Basicamente al hacer una carpeta nueva bajo maven se transcribio en su mayoria
+el codigo y esto "facilito" un poco darle orden bajo los lineamientos que hemos
+tenido en clase en cuando a constructores y los get and set, los ; y la declaracion
+de los tipos de datos
